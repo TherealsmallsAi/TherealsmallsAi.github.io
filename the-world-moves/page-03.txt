@@ -254,7 +254,27 @@ kJDQeEsmEqUB/bWEuKY1PBO6HfVetqYq+j3fEnomMJKR8BecpPy8kF+Vsfm/rrrVbOB8ndJXMnRRH98T
       markersEl.appendChild(b);
     });
     function fmt(t){ t = Math.max(0, Math.round(t)); return Math.floor(t/60) + ":" + String(t%60).padStart(2,"0"); }
-    function toggle(){ if (audio.paused) audio.play(); else audio.pause(); }
+    function toggle(){
+      if (!audio.paused) { audio.pause(); return; }
+      /* One shared audio element for hero, card, and mini player. The record
+         is a large inlined file, so the first tap can land before the browser
+         is ready; load it and keep the request alive until playback starts. */
+      var status=document.getElementById("audioStatus");
+      function attempt(){
+        var r=audio.play();
+        if (r && r.catch) r.catch(function(){
+          if (status) status.textContent="Loading the record…";
+          audio.addEventListener("canplay", function once(){
+            audio.removeEventListener("canplay", once);
+            var r2=audio.play();
+            if (r2 && r2.catch) r2.catch(function(){ if(status) status.textContent="Tap play once more — the record is loaded."; });
+          });
+        });
+      }
+      if (audio.readyState===0) audio.load();
+      attempt();
+      setTimeout(function(){ if (audio.paused && audio.readyState>=2) attempt(); }, 600);
+    }
     playBtn.addEventListener("click", toggle);
     mini.addEventListener("click", toggle);
     heroPlay.addEventListener("click", function(){
