@@ -217,7 +217,6 @@ kJDQeEsmEqUB/bWEuKY1PBO6HfVetqYq+j3fEnomMJKR8BecpPy8kF+Vsfm/rrrVbOB8ndJXMnRRH98T
   /* ================= the record itself ================= */
   (function player(){
     var audio = document.getElementById("audio");
-    var playBtn = document.getElementById("playBtn");
     var heroPlay = document.getElementById("heroPlay");
     var mini = document.getElementById("miniPlayer");
     var wave = document.getElementById("wave");
@@ -275,7 +274,6 @@ kJDQeEsmEqUB/bWEuKY1PBO6HfVetqYq+j3fEnomMJKR8BecpPy8kF+Vsfm/rrrVbOB8ndJXMnRRH98T
       attempt();
       setTimeout(function(){ if (audio.paused && audio.readyState>=2) attempt(); }, 600);
     }
-    playBtn.addEventListener("click", toggle);
     mini.addEventListener("click", toggle);
     heroPlay.addEventListener("click", function(){
       var wasPaused = audio.paused;
@@ -284,8 +282,6 @@ kJDQeEsmEqUB/bWEuKY1PBO6HfVetqYq+j3fEnomMJKR8BecpPy8kF+Vsfm/rrrVbOB8ndJXMnRRH98T
     });
     function paint(){
       var playing = !audio.paused && !audio.ended;
-      playBtn.textContent = playing ? "❚❚" : "▶";
-      playBtn.setAttribute("aria-label", playing ? "Pause THE WORLD MOVES" : "Play THE WORLD MOVES");
       heroPlay.querySelector(".play-ic").textContent = playing ? "❚❚" : "▶";
       heroPlay.querySelector(".play-label").textContent = playing ? "Pause it" : (audio.currentTime > 1 && !audio.ended ? "Keep it playing" : "Play the record");
       mini.querySelector(".ic").textContent = playing ? "❚❚" : "▶";
