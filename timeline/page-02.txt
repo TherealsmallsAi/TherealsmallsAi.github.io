@@ -1,0 +1,34 @@
+Fb2UMzYQstaDgP/GJfOSKHYafV0Xof+BJFLaarcqW7NNVqZ6jLkuE6LxOi0pYFN5JVBlF5RdgDptUWyrIouttkDhu5A8Jfp/XCaU2GAI3LJuSR+MTk9LZdDrtNJaM0sAAA="></audio></header>
+<article><div class="top"><span class="rank">01</span><span>Nº 196 · Dec 14</span></div>
+<h2>SEVENTEEN TIMES.</h2><div class="num">~2 min vs 11</div><p>OpenAI's Skydive went live in ChatGPT on macOS — it watches the desktop, takes voice or text, and does the clicking itself.</p>
+<p class="catch"><b>The catch.</b> 17× is OpenAI's own OSWorld 2.1 number, not independently verified, and it burns Pro usage fast — about five hours a week.</p><p class="src">Source: OpenAI, as reported Dec 14</p>
+<a href="https://youtube.com/shorts/LqRunHb-jzo" target="_blank" rel="noopener">Watch the case file →</a></article><article><div class="top"><span class="rank">02</span><span>Nº 209 · Dec 16</span></div>
+<h2>ZERO POINT EIGHT FOUR.</h2><div class="num">0.66 → 0.84</div><p>DeepMind science agents mined genome archives and rebuilt AlphaFold 3's inputs. The model never changed — the inputs did, and near-experimental predictions doubled, 5 to 10.</p>
+<p class="catch"><b>The catch.</b> Self-scored, outside the CASP window, no outside assessor. Slow and costly, hard cases only.</p><p class="src">Source: Google DeepMind, company-reported</p>
+<a href="https://youtube.com/shorts/E99a8eZv5tk" target="_blank" rel="noopener">Watch the case file →</a></article><article><div class="top"><span class="rank">03</span><span>Nº 211 · Dec 17</span></div>
+<h2>THIRTY-NINE TO SEVEN.</h2><div class="num">39s → 6m53s</div><p>Physical Intelligence's Pi 1 learns language, images, video, and robotic movement in one model. Task horizon went from 39 seconds to nearly seven minutes in eight months.</p>
+<p class="catch"><b>The catch.</b> Company-run testing — 300+ instructions, 10,000 trials — not independently verified. Partner API beta first.</p><p class="src">Source: Physical Intelligence; Reuters demos</p>
+<a href="https://facebook.com/reel/1504123168315838/" target="_blank" rel="noopener">Watch the case file →</a></article><article><div class="top"><span class="rank">04</span><span>Nº 217 · Dec 18</span></div>
+<h2>LIGHTER THAN HYDROGEN.</h2><div class="num">40%+ fewer tokens</div><p>Gemini Helium replaced Hydrogen just 36 days later, same list price, matching the top score with over 40% fewer output tokens.</p>
+<p class="catch"><b>The catch.</b> Most numbers are Google's own, against Google's comparison set — and independent Vals AI scored Helium below Hydrogen on Terminal-Bench. We said so.</p><p class="src">Source: Google blog, 9to5Google, i10X News</p>
+<a href="https://youtube.com/shorts/uJvIuapYn7I" target="_blank" rel="noopener">Watch the case file →</a></article><article><div class="top"><span class="rank">05</span><span>Nº 218 · Dec 18</span></div>
+<h2>NO CLOUD REQUIRED.</h2><div class="num">30B · Apache 2.0</div><p>Meta's Muse Glimmer 1.5 is open, 30 billion parameters, over a million tokens of context — a serious model you can actually own.</p>
+<p class="catch"><b>The catch.</b> DeepSWE 74.1 is Meta-reported on its own benchmarks, and the at-home claim assumes 4-bit quantization.</p><p class="src">Source: Meta, Dec 18</p>
+<a href="https://youtube.com/shorts/seA_baNoWtY" target="_blank" rel="noopener">Watch the case file →</a></article><article><div class="top"><span class="rank">06</span><span>Nº 219 · Dec 18</span></div>
+<h2>EIGHT PROOFS. ONE TEAM.</h2><div class="num">First since 1971</div><p>Google's Cogentic team produced eight math results, including the first new exact Cohen–Lenstra result since 1971.</p>
+<p class="catch"><b>The catch.</b> The factoring work is theoretical. Nobody broke RSA, whatever the headlines wanted.</p><p class="src">Source: Google, Dec 18</p>
+<a href="https://youtube.com/shorts/AknSzIsf00c" target="_blank" rel="noopener">Watch the case file →</a></article><article><div class="top"><span class="rank">07</span><span>Nº 221 · Dec 18</span></div>
+<h2>NINETY-SEVEN PERCENT.</h2><div class="num">97% in 28 hours</div><p>An OpenAI model wrote an Etched chip kernel to 97% of the theoretical roofline in 28 hours, working from documentation alone. DeepSeek decode hit up to 116%.</p>
+<p class="catch"><b>The catch.</b> The models weren't disclosed, and the chip isn't in mass production.</p><p class="src">Source: OpenAI / Etched, Dec 18</p>
+<a href="https://youtube.com/shorts/4GnmgnhAuxE" target="_blank" rel="noopener">Watch the case file →</a></article><article><div class="top"><span class="rank">08</span><span>Nº 222 · Dec 19</span></div>
+<h2>284 BILLION. OPEN.</h2><div class="num">284B · 13B active</div><p>Prime Intellect released INTELLECT-4 with the weights and the training stack public — not just a model, the recipe too.</p>
+<p class="catch"><b>The catch.</b> The flattering scores came from company tests in its own co-designed harness. On DeepSWE it trails the best, 58.0 to 72.1.</p><p class="src">Source: Prime Intellect, Dec 18 evening</p>
+<a href="https://youtube.com/shorts/EmRvZNr0n98" target="_blank" rel="noopener">Watch the case file →</a></article><article><div class="top"><span class="rank">09</span><span>Nº 228 · Dec 20</span></div>
+<h2>ONE HUNDRED TRILLION A DAY.</h2><div class="num">100T+ tokens/day</div><p>DeepSeek open-sourced 3FS vnext under MIT — a 300-node system holding about 100 pebibytes of KV cache, with cache hits above 95%.</p>
+<p class="catch"><b>The catch.</b> DeepSeek's own numbers, and this only matters if you run a giant cluster.</p><p class="src">Source: DeepSeek, Dec 19</p>
+<a href="https://youtube.com/shorts/JuCJxvko5kY" target="_blank" rel="noopener">Watch the case file →</a></article><article><div class="top"><span class="rank">10</span><span>AFTER DARK · Dec 20</span></div>
+<h2>THE PROOF LEDGER.</h2><div class="num">896 pages</div><p>An unnamed OpenAI model produced an 896-page manuscript claiming part of Birch and Swinnerton-Dyer, Lean-checked outside. Anthropic's Rattle passed 19,000 GitHub stars the same weekend.</p>
+<p class="catch"><b>The catch.</b> No referee has passed it and Clay still lists the problem unsolved. A claim is not a solution — that's the whole desk in one line.</p><p class="src">Source: Manuscript dated Dec 19; GitHub</p>
+<a href="https://www.instagram.com/p/DhMS1BwDG-2/" target="_blank" rel="noopener">Watch the case file →</a></article>
+<footer>Follow Small Talk AI News for your daily AI breakthroughs.<br><b style="color:#00FF88">The future never sleeps.</b></footer>
+</div></body></html>
